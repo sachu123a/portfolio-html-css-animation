@@ -66,11 +66,12 @@ nav a:hover{
 
 }
 #homeimages img{
-    height: 100%;
+    height: 90%;
     position: absolute;
     left: 30%;
-    bottom: 0px;
+    bottom: 50px;
     transition: left 2s,bottom 2s;
+   
 }
 #homeimages:hover #shape{
     bottom: 70px;
